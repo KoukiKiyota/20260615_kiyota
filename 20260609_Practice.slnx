@@ -1,0 +1,11 @@
+<Solution>
+  <Project Path="20260609_Practice/20260609_Practice.csproj" />
+  <Project Path="20260615_Dentaku/20260615_Dentaku.csproj" Id="72fe7300-a879-4077-b003-001eee2a9192" />
+  <Project Path="20260615_RPG/20260615_RPG.csproj" Id="c890a2db-c349-4594-b4df-9c65d0137050" />
+  <Project Path="20260615_rPractic/20260615_rPractice.csproj" Id="f6194156-973c-4dd8-8e85-4152d1d9b4e8" />
+  <Project Path="Animal/Animal277.csproj" Id="8e43f4cd-b1f8-455c-b5bc-819bd271046c" />
+  <Project Path="Dentak/Dentak.csproj" Id="b70b350f-5091-4d78-bfcd-0252ef9b4344" />
+  <Project Path="jihanki/jihanki.csproj" Id="3bc480b7-220c-4ea3-90bb-b59b39a88c1e" />
+  <Project Path="Reigai/Reigai.csproj" Id="323fb66b-dfae-4172-88cb-a29b3cf47885" />
+  <Project Path="Student/Student.csproj" Id="285f547b-8dc5-4454-a753-c6e0d0f9eb36" />
+</Solution>
